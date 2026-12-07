@@ -7,7 +7,7 @@ Esta carpeta tiene lo que el alumno mira en pantalla durante el examen. **Nada d
 | [`hojas_candidato.md`](hojas_candidato.md) | Alumno | Índice del cuaderno: **empieza aquí** el día del examen |
 | [`cuaderno/`](cuaderno/) | Alumno | Una página por modelo (1-10) con tus fotos, las de Sam y la tarea de la Parte 3 |
 | [`img/`](img/) | — | Las 40 fotos que muestran las páginas del cuaderno ([nombres y formato](img/LEEME.md)) |
-| [`fotos.md`](fotos.md) | Profesor | Descripción de cada foto y texto para generarla de nuevo |
+| [`fotos.md`](fotos.md) | Mateo Lara | Descripción de cada foto y texto para generarla de nuevo |
 
 ## Si eres alumno
 
