@@ -26,7 +26,6 @@ Tiempo: unos 10 minutos. Necesitas un ordenador para el montaje (después puedes
 
 ## Paso 0. Antes de empezar
 - Ten una **cuenta gratuita de ChatGPT** e inicia sesión en [chatgpt.com](https://chatgpt.com).
-- **Descarga los archivos** de este repositorio: en la página principal de GitHub pulsa el botón verde **Code** y luego **Download ZIP**. Descomprime el ZIP (doble clic en Mac; clic derecho → *Extraer todo* en Windows).
 - Elige la carpeta de tu examen: [`languagecert-c1`](../languagecert-c1/README.md) (LanguageCert C1) o [`cambridge-b2-first`](../cambridge-b2-first/README.md) (Cambridge B2 First). En esta guía la llamamos `<examen>`.
 - Vas a usar 5 archivos de esa carpeta:
 
